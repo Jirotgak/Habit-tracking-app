@@ -1,0 +1,6 @@
+{
+  "name": "Habit Tracker",
+  "description": "A responsive, mobile-first habit tracker with automated reminders and an AI-powered habit coaching strategist using Gemini's high thinking level.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
